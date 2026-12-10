@@ -6,11 +6,11 @@ import { StatusTag } from '../components/StatusTag/StatusTag';
 import { mailto, profile } from './profile';
 import './docs.css';
 
-// Artwork from the Figma cover.
+// Artwork from the Figma cover, with the lower half centred under the cap.
 const Acorn = () => (
   <svg viewBox="0 0 410 472" role="img" aria-label="Acorn">
     <path transform="translate(181 0)" fill="#007d3f" d="M0 99C0 60 18 24 47 4C51 1 55 0 59 0C71 0 80 9 80 20C80 27 77 33 71 38C52 54 43 76 43 99Z" />
-    <path transform="translate(52 257)" fill="#6dd57e" d="M0 13C0 5 6 0 14 0C65 5 116 9 169 9C222 9 273 5 324 0C332 0 338 5 338 13C332 96 274 166 185 211C175 216 163 216 153 211C64 166 6 96 0 13Z" />
+    <path transform="translate(36 257)" fill="#6dd57e" d="M0 13C0 5 6 0 14 0C65 5 116 9 169 9C222 9 273 5 324 0C332 0 338 5 338 13C332 96 274 166 185 211C175 216 163 216 153 211C64 166 6 96 0 13Z" />
     <path transform="translate(0 77)" fill="#007d3f" d="M0 133C0 123 3 110 9 99C39 40 110 0 205 0C300 0 371 40 401 99C407 110 410 123 410 133C410 144 403 151 392 152C325 159 267 161 205 161C143 161 85 159 18 152C7 151 0 144 0 133Z" />
   </svg>
 );
