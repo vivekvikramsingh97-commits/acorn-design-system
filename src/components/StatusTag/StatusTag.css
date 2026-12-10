@@ -1,0 +1,24 @@
+.acorn-tag {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  height: 21px;
+  padding: 0 var(--acorn-space-10);
+  border-radius: var(--acorn-radius-10);
+  font-family: var(--acorn-font-base);
+  font-size: 11px;
+  font-weight: var(--acorn-weight-semibold);
+  line-height: normal;
+  white-space: nowrap;
+}
+.acorn-tag--positive { background: var(--acorn-status-positive-bg); color: var(--acorn-text-positive); }
+.acorn-tag--negative { background: var(--acorn-status-negative-bg); color: var(--acorn-status-negative); }
+.acorn-tag--info { background: var(--acorn-surface-info); color: var(--acorn-surface-rankings); }
+.acorn-tag--reward { background: var(--acorn-surface-reward); color: var(--acorn-text-reward); }
+.acorn-tag--selected {
+  border-radius: var(--acorn-radius-full);
+  background: var(--acorn-action-transfer);
+  color: var(--acorn-text-on-color);
+  font-weight: var(--acorn-weight-bold);
+  text-transform: uppercase;
+}

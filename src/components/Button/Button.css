@@ -1,0 +1,102 @@
+.acorn-button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--acorn-space-10);
+  margin: 0;
+  border: 0;
+  background: transparent;
+  color: var(--acorn-text-on-color);
+  font-family: var(--acorn-font-base);
+  line-height: normal;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 120ms ease, box-shadow 120ms ease;
+}
+
+/* Treatments */
+.acorn-button--primary {
+  min-height: 50px;
+  padding: 0 var(--acorn-space-48);
+  border-radius: var(--acorn-radius-12);
+  background-color: var(--acorn-action-transfer);
+  box-shadow: var(--acorn-depth-action-glow);
+  font-size: 15px;
+  font-weight: var(--acorn-weight-bold);
+  text-transform: uppercase;
+}
+.acorn-button--lesson {
+  min-height: 32px;
+  padding: 0 var(--acorn-space-16);
+  border-radius: var(--acorn-radius-8);
+  background-color: var(--acorn-action-lesson);
+  font-size: 13px;
+  font-weight: var(--acorn-weight-regular);
+}
+.acorn-button--highlight {
+  min-height: 47px;
+  padding: 0 46px;
+  border-radius: var(--acorn-radius-12);
+  background-color: var(--acorn-action-highlight);
+  font-size: 16px;
+  font-weight: var(--acorn-weight-bold);
+}
+.acorn-button--text {
+  min-height: 50px;
+  padding: 0 var(--acorn-space-16);
+  border-radius: var(--acorn-radius-12);
+  color: #475569;
+  font-size: 15px;
+  font-weight: var(--acorn-weight-bold);
+  text-transform: uppercase;
+}
+.acorn-button--full {
+  width: 100%;
+}
+
+/* Hover, focus, disabled and loading are not drawn in Figma yet. These are the code's defaults. */
+.acorn-button--primary:hover:not(:disabled, [aria-busy='true']) {
+  background-color: color-mix(in srgb, var(--acorn-action-transfer) 90%, black);
+}
+.acorn-button--lesson:hover:not(:disabled, [aria-busy='true']) {
+  background-color: color-mix(in srgb, var(--acorn-action-lesson) 86%, black);
+}
+.acorn-button--highlight:hover:not(:disabled, [aria-busy='true']) {
+  background-color: color-mix(in srgb, var(--acorn-action-highlight) 90%, black);
+}
+.acorn-button--text:hover:not(:disabled, [aria-busy='true']) {
+  background-color: var(--acorn-surface-canvas);
+}
+.acorn-button:focus-visible {
+  outline: 3px solid var(--acorn-text-modal);
+  outline-offset: 2px;
+}
+.acorn-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.acorn-button[aria-busy='true'] {
+  cursor: progress;
+}
+
+.acorn-button__icon {
+  display: inline-flex;
+  flex: none;
+  width: 16px;
+  height: 16px;
+}
+.acorn-button__icon > svg {
+  width: 100%;
+  height: 100%;
+}
+.acorn-button__spinner {
+  animation: acorn-spin 800ms linear infinite;
+}
+@keyframes acorn-spin {
+  to { transform: rotate(360deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .acorn-button { transition: none; }
+  .acorn-button__spinner { animation-duration: 3s; }
+}

@@ -1,0 +1,361 @@
+{
+  "primitives": {
+    "amber/reward-tint": "#fef5e0",
+    "amber/highlight": "#f5a623",
+    "blue/rankings": "#0888e2",
+    "blue/info-tint": "#cce4f8",
+    "blue/info-accent": "#7dc9ff",
+    "coral/overdue": "#de5a61",
+    "coral/overdue-tint": "#fceaea",
+    "emerald/money": "#10b981",
+    "emerald/tag": "#04855a",
+    "gold/reward": "#d4a017",
+    "gold/rank": "#ffd700",
+    "gold/progress": "#ffda58",
+    "gray/canvas": "#f3f4f6",
+    "gray/subtle": "#f9fafb",
+    "gray/disabled": "#9ca3af",
+    "gray/divider": "#e5e7eb",
+    "green/positive": "#16a34a",
+    "green/transfer": "#22c55e",
+    "green/lesson": "#007d3f",
+    "green/navigation": "#2db663",
+    "green/navigation-tint": "#e5fbeb",
+    "green/success-tint": "#e8fae9",
+    "green/accent": "#6dd57e",
+    "green/streak": "#46b858",
+    "navy/ink": "#293452",
+    "navy/navigation": "#3b4865",
+    "navy/modal": "#1b2534",
+    "neutral/white": "#ffffff",
+    "orange/streak-tint": "#fff7ed",
+    "slate/inset": "#f8fafc",
+    "slate/secondary": "#64748b",
+    "slate/muted": "#94a3b8",
+    "slate/border": "#e2e8f0"
+  },
+  "color": {
+    "surface/card": {
+      "value": "neutral/white",
+      "use": "Cards and sheets"
+    },
+    "surface/canvas": {
+      "value": "gray/canvas",
+      "use": "Page and sidebar background"
+    },
+    "surface/inset": {
+      "value": "slate/inset",
+      "use": "Content set inside a card"
+    },
+    "surface/subtle": {
+      "value": "gray/subtle",
+      "use": "Quiet controls, such as close"
+    },
+    "surface/money": {
+      "value": "emerald/money",
+      "use": "Main balance panel"
+    },
+    "surface/rankings": {
+      "value": "blue/rankings",
+      "use": "Rankings and points panel"
+    },
+    "surface/info": {
+      "value": "blue/info-tint",
+      "use": "Year badge"
+    },
+    "surface/reward": {
+      "value": "amber/reward-tint",
+      "use": "House and badge background"
+    },
+    "surface/streak": {
+      "value": "orange/streak-tint",
+      "use": "Streak surface"
+    },
+    "text/primary": {
+      "value": "navy/ink",
+      "use": "Titles and body"
+    },
+    "text/navigation": {
+      "value": "navy/navigation",
+      "use": "Sidebar labels"
+    },
+    "text/secondary": {
+      "value": "slate/secondary",
+      "use": "Supporting text"
+    },
+    "text/muted": {
+      "value": "slate/muted",
+      "use": "Labels and metadata"
+    },
+    "text/disabled": {
+      "value": "gray/disabled",
+      "use": "Unavailable text"
+    },
+    "text/modal": {
+      "value": "navy/modal",
+      "use": "Dialog titles"
+    },
+    "text/positive": {
+      "value": "green/positive",
+      "use": "Paid, done, moving up"
+    },
+    "text/tag": {
+      "value": "emerald/tag",
+      "use": "New tag"
+    },
+    "text/reward": {
+      "value": "gold/reward",
+      "use": "House label"
+    },
+    "border/default": {
+      "value": "gray/divider",
+      "use": "Dividers and progress track"
+    },
+    "border/subtle": {
+      "value": "slate/border",
+      "use": "Panel outlines"
+    },
+    "action/transfer": {
+      "value": "green/transfer",
+      "use": "Main action"
+    },
+    "action/lesson": {
+      "value": "green/lesson",
+      "use": "Lesson action"
+    },
+    "action/highlight": {
+      "value": "amber/highlight",
+      "use": "Playful action"
+    },
+    "nav/selected-text": {
+      "value": "green/navigation",
+      "use": "Current page label"
+    },
+    "nav/selected-bg": {
+      "value": "green/navigation-tint",
+      "use": "Current page background"
+    },
+    "status/positive-bg": {
+      "value": "green/success-tint",
+      "use": "Paid and success tags"
+    },
+    "status/negative": {
+      "value": "coral/overdue",
+      "use": "Overdue and notifications"
+    },
+    "status/negative-bg": {
+      "value": "coral/overdue-tint",
+      "use": "Money out"
+    },
+    "accent/green": {
+      "value": "green/accent",
+      "use": "Positive accents"
+    },
+    "accent/info": {
+      "value": "blue/info-accent",
+      "use": "Motivational banner"
+    },
+    "accent/rank": {
+      "value": "gold/rank",
+      "use": "Rank number"
+    },
+    "accent/progress": {
+      "value": "gold/progress",
+      "use": "Progress marker"
+    },
+    "link/positive": {
+      "value": "green/streak",
+      "use": "Streak link"
+    },
+    "overlay/points-surface": {
+      "value": "rgb(255 255 255 / 0.094)",
+      "use": "Panel on a coloured card"
+    },
+    "overlay/detail-control": {
+      "value": "rgb(255 255 255 / 0.133)",
+      "use": "Button on a coloured card"
+    },
+    "overlay/stat-border": {
+      "value": "rgb(255 255 255 / 0.2)",
+      "use": "Outline on a coloured card"
+    },
+    "text/on-color": {
+      "value": "neutral/white",
+      "use": "Text on a strong colour"
+    },
+    "text/on-color-strong": {
+      "value": "rgb(255 255 255 / 0.867)",
+      "use": "Labels on a coloured card"
+    },
+    "text/on-color-supporting": {
+      "value": "rgb(255 255 255 / 0.667)",
+      "use": "Supporting text on a coloured card"
+    }
+  },
+  "spacing": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "8": 8,
+    "10": 10,
+    "12": 12,
+    "14": 14,
+    "16": 16,
+    "18": 18,
+    "20": 20,
+    "24": 24,
+    "28": 28,
+    "32": 32,
+    "40": 40,
+    "48": 48
+  },
+  "radius": {
+    "4": 4,
+    "6": 6,
+    "8": 8,
+    "10": 10,
+    "12": 12,
+    "14": 14,
+    "16": 16,
+    "20": 20,
+    "24": 24,
+    "full": 9999
+  },
+  "fontFamily": {
+    "base": "'Inter Variable', Inter, system-ui, sans-serif"
+  },
+  "fontWeight": {
+    "regular": 400,
+    "medium": 500,
+    "semibold": 600,
+    "bold": 700,
+    "extrabold": 800,
+    "black": 900
+  },
+  "gradient": {
+    "money-hero": "linear-gradient(90deg, #10b981, #059669)",
+    "account-selected": "linear-gradient(90deg, #22c55e, #16a34a)",
+    "balance-diagonal": "linear-gradient(135deg, #10b981, #059669)",
+    "rankings-mobile": "linear-gradient(135deg, #0888e2, #1a498b)"
+  },
+  "depth": {
+    "subtle": "0 2px 8px rgb(0 0 0 / 0.05)",
+    "badge": "0 2px 4px rgb(0 0 0 / 0.12)",
+    "analytics-soft": "0 4px 12px rgb(15 23 42 / 0.04)",
+    "utility": "0 4px 8px rgb(148 163 184 / 0.25)",
+    "panel": "0 8px 24px rgb(0 0 0 / 0.06)",
+    "dialog-soft": "0 12px 32px rgb(27 37 52 / 0.12)",
+    "dialog": "0 16px 32px rgb(0 0 0 / 0.2)",
+    "action-glow": "0 10px 24px -8px rgb(34 197 94 / 0.2)"
+  },
+  "textStyles": [
+    [
+      "display/metric/64",
+      "bold",
+      64
+    ],
+    [
+      "display/metric/56",
+      "black",
+      56
+    ],
+    [
+      "display/metric/48",
+      "extrabold",
+      48
+    ],
+    [
+      "display/metric/44",
+      "extrabold",
+      44
+    ],
+    [
+      "display/metric/38",
+      "bold",
+      38
+    ],
+    [
+      "display/metric/36",
+      "bold",
+      36
+    ],
+    [
+      "heading/metric/28",
+      "bold",
+      28
+    ],
+    [
+      "heading/metric/26",
+      "bold",
+      26
+    ],
+    [
+      "heading/metric/24",
+      "bold",
+      24
+    ],
+    [
+      "heading/metric/22",
+      "bold",
+      22
+    ],
+    [
+      "section/card-title/20",
+      "bold",
+      20
+    ],
+    [
+      "section/card-title/18",
+      "bold",
+      18
+    ],
+    [
+      "body/emphasis/17",
+      "bold",
+      17
+    ],
+    [
+      "body/emphasis/16",
+      "bold",
+      16
+    ],
+    [
+      "body/emphasis/15",
+      "bold",
+      15
+    ],
+    [
+      "body/emphasis/14",
+      "regular",
+      14
+    ],
+    [
+      "label/support/13",
+      "regular",
+      13
+    ],
+    [
+      "label/support/12",
+      "regular",
+      12
+    ],
+    [
+      "caption/micro/11",
+      "regular",
+      11
+    ],
+    [
+      "caption/micro/10",
+      "regular",
+      10
+    ],
+    [
+      "caption/micro/9",
+      "medium",
+      9
+    ]
+  ]
+}
